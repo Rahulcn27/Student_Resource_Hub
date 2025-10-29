@@ -1,0 +1,112 @@
+#contact_navbar{
+  width: 1215px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+   }
+   #contact_a1{
+    color: black;
+     margin-right: 9%;
+     margin-top: 35px;
+     font-size: x-large;
+     text-decoration: none;
+     border: 1.5px  solid white;
+   border-radius: 5px;
+   background-color: white;
+   position: absolute;
+   right: 15%;
+   }
+         .contact_h2{
+             color: azure;
+             text-align: center;
+         }
+     .contact_header{
+         background-image:url('../../../public/assets/navimg.png');
+     height: 100vh;
+     background-size: cover;
+     background-position: center;
+     }
+     #contact_imgone{
+     margin-right: 71%;
+      margin-left: 1px;
+      height: 130px;
+      width: 350px;
+  }
+     .contact_footer {
+     background-color: #333;
+     color: white;
+     padding: 40px 0;
+     text-align: center;
+   }
+ .contact_footer-logo {
+     margin-bottom: 20px;
+   }
+   .contact_footer-links {
+     list-style: none;
+     padding: 0;
+     display: flex;
+     justify-content: center;
+     margin-bottom: 30px;
+   }
+ .contact_footer-links li {
+     margin: 0 15px;
+   }
+ .contact_footer-links a {
+     color: white;
+     text-decoration: none;
+     transition: color 0.3s;
+   }
+   .contact_main{
+     height: 300px;
+     width: 650px;
+     align-items: center;
+     margin:auto;
+     background-color:rgba(255,255,255,0.2) ;
+     border-radius: 15px;
+   }
+   #contact_sub1{
+     display: flex;
+    flex-direction: row;
+    align-items: center;
+     text-align: left;
+     margin-left: 40px;
+   }
+   #contact_sub2{
+     display: flex;
+    flex-direction: row;
+    align-items: center;
+     text-align: left;
+     margin-left: 40px;
+   }
+   .contact_p{
+     color: aliceblue;
+     font-size: 20px;
+   }
+   .contact_footer {
+     background-color: #333;
+     color: white;
+     padding: 40px 0;
+     text-align: center;
+   }
+ .contact_footer-logo {
+     margin-bottom: 20px;
+   }
+   .contact_footer-links {
+     list-style: none;
+     padding: 0;
+     display: flex;
+     justify-content: center;
+     margin-bottom: 30px;
+   }
+ .contact_footer-links li {
+     margin: 0 15px;
+   }
+ .contact_footer-links a {
+     color: white;
+     text-decoration: none;
+     transition: color 0.3s;
+   }
+ .contact_footer-links a:hover {
+     color: #66ccff;
+   }

@@ -1,0 +1,60 @@
+*{
+    padding: 0;
+    margin: 0;
+   
+  }
+  #book_head{
+    background-image:url('../../../public/assets/sub/ebookimg.png');
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+  }
+  
+    #book_bbr{
+    display: flex;
+    flex-direction:row;
+ justify-content: space-evenly;
+ margin-top: 5%;
+}
+.book_button{
+    border-radius: 10px;
+    border-width: 10px;
+    border-color: grey;
+    padding: 3px 6px;
+  color: white;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0px 0px 0px rgba(0,0,0,0.5),15px 15px 15px rgba(0,0,0,0.5);
+  transition: box-shadow 0.3s;
+}
+.book_button:hover{
+    box-shadow: 0 0 10px rgba(0, 0, 0, 3);
+    background-color:#C0C0C0;
+}
+.book_footer {
+    background-color: #333;
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+  }
+.book_footer-logo {
+    margin-bottom: 20px;
+  }
+  .book_footer-links {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+  }
+.book_footer-links li {
+    margin: 0 15px;
+  }
+.book_footer-links a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+.book_footer-links a:hover {
+    color: #66ccff;
+  }

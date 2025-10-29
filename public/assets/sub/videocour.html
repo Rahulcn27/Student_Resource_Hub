@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+header{
+    background-image:url('videocimg.png');
+    height: 160vh;
+    background-size: cover;
+    background-position: center;
+}
+#navbar{
+   width: 1215px;
+   display: flex;
+   flex-direction: row-reverse;
+  }
+#a1{
+    text-decoration: none;
+    color:white;
+    font-weight: bolder;
+    margin-right: 40px;
+    margin-top: 30px;
+    border: 1.5px  solid transparent;
+    transition: 0.6s ease;
+    border-radius: 5px;}
+    #a1:hover{
+        background-color:white;
+        color: black;
+    }
+#a2{
+    text-decoration: none;
+    color:white;
+   font-weight: bolder;
+    margin-right: 80px;
+    margin-top: 30px;
+    border: 1.5px  solid transparent;
+    border-radius: 5px;}
+#a2:hover{
+    background-color:white;
+    color:black;
+}
+#a3{
+    text-decoration: none;
+    color:white;
+    font-weight: bolder;
+    margin-right: 40px;
+    margin-top: 30px;
+    border: 1.5px  solid transparent;
+    border-radius: 5px;}
+#a3:hover{
+    background-color:white;
+    color: #000;
+}
+#a4{text-decoration: none;
+    color:white;
+    font-weight: bolder;
+    margin-right: 40px;
+    margin-top: 30px;
+    border: 1.5px solid transparent;
+     border-radius: 5px;
+}
+#a4:hover{background-color:white;
+        color: black;}
+
+#imgone{
+    margin-right: 420px;
+    margin-left: 2px;
+    margin-top: 2px;
+    height: 100px;
+   width: 300px;
+}
+#buttonone{
+    color:black;
+    height: 50px;
+    width: 70px;
+    font-weight: bolder;
+    margin-right: 30px;
+    margin-top: 25px;
+}
+    #vbr{
+    display: flex;
+    flex-direction:row;
+ justify-content: space-evenly;
+}
+#vbr2{
+    display: flex;
+    flex-direction:row;
+ justify-content: space-evenly;
+}
+button{
+    border-radius: 10px;
+    border-width: 10px;
+    border-color: grey;
+    padding: 3px 6px;
+  color: white;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0px 0px 0px rgba(0,0,0,0.5),15px 15px 15px rgba(0,0,0,0.5);
+  transition: box-shadow 0.3s;
+}
+button:hover{
+    box-shadow: 0 0 10px rgba(0, 0, 0, 3);
+    background-color:#C0C0C0;
+}
+.footer {
+    background-color: #333;
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+  }
+.footer-logo {
+    margin-bottom: 20px;
+  }
+  .footer-links {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+  }
+.footer-links li {
+    margin: 0 15px;
+  }
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+.footer-links a:hover {
+    color: #66ccff;
+  }
+</style>
+<body>
+    <header>
+        <div id="navbar">
+        
+        <a id="a2" href="\help.html" ><h2 >Help</h2></a>
+        <a id="a3" href="\contactfolder\contact3.html" ><h2 >ContactUs</h2></a>
+        <a id="a3" href="\aboutfolder\about3.html" ><h2 >About</h2></a>
+        <a id="a4"  href="\index.html"><h2>Home</h2></a>
+        <img id="imgone" src="samplelogo.jpg" alt="logo">
+            </div>
+            <br>
+    <br><br>
+    <br><br>
+    <br><br>
+    <div id="vbr">
+        <div> 
+            <button>
+            <a href="https://www.bing.com/aclk?ld=e85BOaGLkCGRuiPh9srWv5TjVUCUy5Y11CTdaxFC1i2AmbaBj8A0DyVkOhWhFcg14o7ck2-bkK1SvTvJHA9YWu1no6gtWAxsS3yb53UqhzZa8O1dX6MKkNnPsJMbBjf4gJDf6MrsIjYnlriI20CMbVq63HAq4m-r6qB41nxazom6_5khh8Y2bbo2cikbSbC80ZXQ5j1w&u=aHR0cHMlM2ElMmYlMmZ3d3cuY291cnNlcmEub3JnJTJmJTNmdXRtX3NvdXJjZSUzZGJnJTI2dXRtX21lZGl1bSUzZHNlbSUyNnV0bV9jYW1wYWlnbiUzZEIyQ19JTkRJQV9fX0ZUQ09GX19hcnRlX2JpbmdfYnJhbmRlZCUyNnV0bV9jb250ZW50JTNkQjJDX0lORElBX19fRlRDT0ZfX2FydGVfYmluZ19icmFuZGVkJTI2Y2FtcGFpZ25pZCUzZDQxNTM3NDAyNiUyNmFkZ3JvdXBpZCUzZDEyMTA1NjI3NzgyOTExNzElMjZkZXZpY2UlM2RjJTI2a2V5d29yZCUzZGNvdXJzZXJhJTI1MjBjb20lMjZtYXRjaHR5cGUlM2RlJTI2bmV0d29yayUzZG8lMjZkZXZpY2Vtb2RlbCUzZCUyNmFkcG9zdGlvbiUzZCUyNmNyZWF0aXZlaWQlM2QlMjZoaWRlX21vYmlsZV9wcm9tbyUyNm1zY2xraWQlM2RhMDk1ZGQwODQyZjYxZGMxMDUyY2I5ZWIzNjkxY2M0MCUyNnV0bV90ZXJtJTNkY291cnNlcmElMjUyMGNvbQ&rlid=a095dd0842f61dc1052cb9eb3691cc40&ntb=1"  target="main">
+            <img src="/videoimg/Coursera.jpg" height="200px" width="200px">
+            <br>
+            <h2 style=" text-decoration: none; color:black;">Coursera</h3>
+        </a>
+    </button>
+</div>
+
+ <div>
+            <button>
+                <a href="https://www.bing.com/ck/a?!&&p=6f6f6b2798094905JmltdHM9MTY5MjU3NjAwMCZpZ3VpZD0wNzZlMjMxMS0yNTU3LTY3ZDMtMzU3Ni0zMzdkMjRkYzY2NjEmaW5zaWQ9NTI0OQ&ptn=3&hsh=3&fclid=076e2311-2557-67d3-3576-337d24dc6661&psq=infosys+springboard+official+website&u=a1aHR0cHM6Ly9pbmZ5c3ByaW5nYm9hcmQudWsub253aW5nc3Bhbi5jb20vd2ViL2VuLw&ntb=1"  target="main">
+                    <img src="/videoimg/springboard.png" height="200px" width="200px">
+                    <br>
+                    <h2 style=" text-decoration: none; color:black;" >Infosys Springboard</h2>
+                </a>
+                </button>
+</div>
+<div>
+                <button>
+                <a href="https://learning.tcsionhub.in/iDH/India/"  target="main">
+                    <img src="/videoimg/tcs.jpg" height="200px" width="200px">
+                    <br>
+                    <h2 style=" text-decoration: none; color:black;">TCS iON</h2>
+                </a>
+            </button>
+        </div>
+    </div>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+   <div id="vbr2">
+    <div>
+        <button>
+        <a href="https://www.bing.com/ck/a?!&&p=a0065b55734859ebJmltdHM9MTY5MjU3NjAwMCZpZ3VpZD0wNzZlMjMxMS0yNTU3LTY3ZDMtMzU3Ni0zMzdkMjRkYzY2NjEmaW5zaWQ9NTIzNQ&ptn=3&hsh=3&fclid=076e2311-2557-67d3-3576-337d24dc6661&psq=great+learning+official+website&u=a1aHR0cHM6Ly93d3cubXlncmVhdGxlYXJuaW5nLmNvbS8&ntb=1"  target="main">
+            <img src="/videoimg/great.jpg" height="200px" width="200px">
+            <br>
+            <h2 style=" text-decoration: none; color:black;">Great Learning</h2>
+        </a>
+    </button>
+</div>
+<div>
+    <button>
+    <a href="https://www.bing.com/ck/a?!&&p=d34d8d81603ed593JmltdHM9MTY5MjU3NjAwMCZpZ3VpZD0wNzZlMjMxMS0yNTU3LTY3ZDMtMzU3Ni0zMzdkMjRkYzY2NjEmaW5zaWQ9NTIzOQ&ptn=3&hsh=3&fclid=076e2311-2557-67d3-3576-337d24dc6661&psq=machinelearning.org.in&u=a1aHR0cHM6Ly9tYWNoaW5lbGVhcm5pbmcub3JnLmluL2NvdXJzZXMv&ntb=1"  target="main">
+        <img src="/videoimg/machine.png" height="200px" width="200px">
+        <br>
+        <h2 style=" text-decoration: none; color:black;">Machine Learning</h2>
+    </a>
+</button>
+</div>
+   </div>
+</header>
+<footer class="footer">
+           
+    <img style=" max-width: 100px;" src="footerlogo.png" alt="Logo">
+
+  <ul class="footer-links">
+    <li><a href="\index.html">Home</a></li>
+    <li><a href="/sub/videocour.html">Courses</a></li>
+    <li><a href="\aboutfolder\about3.html">About Us</a></li>
+    <li><a href="\contactfolder\contact3.html">Contact</a></li>
+  </ul>
+  <p>&copy; 2023 Your Educational Website. All rights reserved.</p>
+  <p>Designed by Immortal Soul</p>
+</footer>
+
+</body>
+</html>

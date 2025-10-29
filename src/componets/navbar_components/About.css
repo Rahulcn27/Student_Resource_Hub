@@ -1,0 +1,66 @@
+#about_navbar{
+    width: 1215px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+   }
+   #about_a1{
+    color: black;
+     margin-right: 9.5%;
+     margin-top: 35px;
+     font-size: x-large;
+     height: 50%;
+     text-decoration: none;
+     border: 1.5px  solid white;
+   border-radius: 5px;
+   background-color: white;
+   }
+  .about_h2{
+             color: azure;
+             text-align: center;
+             margin-left: 20%;
+             margin-right: 20%;
+             margin-top: 5%;
+             font-size: x-large;
+             
+         }
+    .about_header{
+         background-image:url('../../../public/assets/navimg.png');
+     height: 100vh;
+     background-size: cover;
+     background-position: center;
+     }
+     #about_imgone{
+         align-items: start;
+         margin-left: 2px;
+         height: 130px;
+         width: 350px;
+     }
+     .about_footer {
+     background-color: #333;
+     color: white;
+     padding: 40px 0;
+     text-align: center;
+   }
+ .about_footer-logo {
+     margin-bottom: 20px;
+   }
+   .about_footer-links {
+     list-style: none;
+     padding: 0;
+     display: flex;
+     justify-content: center;
+     margin-bottom: 30px;
+   }
+ .about_footer-links li {
+     margin: 0 15px;
+   }
+ .about_footer-links a {
+     color: white;
+     text-decoration: none;
+     transition: color 0.3s;
+   }
+ .about_footer-links a:hover {
+     color: #66ccff;
+   }

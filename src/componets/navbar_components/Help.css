@@ -1,0 +1,74 @@
+
+.help_h1 {
+    color: #333;
+}
+.help_p {
+    font-size: large;
+}
+#help_navbar{
+width: 1215px;
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+}
+#help_a1{
+    color: black;
+    margin-right: 9.5%;
+    margin-top: 30px;
+    font-size: x-large;
+    text-decoration: none;
+    border: 1.5px  solid white;
+  border-radius: 5px;
+  background-color: white;
+  position: absolute;
+  right: 8%;
+}
+.help_h2{
+    color: azure;
+    text-align: center;
+}
+.help_header{
+background-image:url('../../../public/assets/navimg.png');
+height: 101vh;
+background-size: cover;
+background-position: center;
+}
+#help_imgone{
+margin-right: 71%;
+margin-left: 1px;
+margin-top: 2px;
+height: 130px;
+width: 350px;
+}
+.help_footer {
+background-color: #333;
+color: white;
+padding: 40px 0;
+text-align: center;
+}
+.help_footer-logo {
+margin-bottom: 20px;
+}
+.help_footer-links {
+list-style: none;
+padding: 0;
+display: flex;
+justify-content: center;
+margin-bottom: 30px;
+}
+.help_footer-links li {
+margin: 0 15px;
+}
+.help_footer-links a {
+color: white;
+text-decoration: none;
+transition: color 0.3s;
+}
+.help_footer-links a:hover {
+color: #66ccff;
+}
+.help_header{
+text-align: center;
+color: aliceblue;
+}

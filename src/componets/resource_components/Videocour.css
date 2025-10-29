@@ -1,0 +1,72 @@
+*{
+    padding: 0;
+    margin: 0;
+   
+  }
+  #Videocour_head{
+    background-image:url('../../../public/assets/sub/videocimg.png');
+    height: 130vh;
+    background-size: cover;
+    background-position: center;
+  }
+  
+#Videocour_buttonone{
+    color:black;
+    height: 50px;
+    width: 70px;
+    font-weight: bolder;
+    margin-right: 30px;
+    margin-top: 25px;
+}
+    #Videocour_vbr{
+    display: flex;
+    flex-direction:row;
+ justify-content: space-evenly;
+}
+#Videocour_vbr2{
+    display: flex;
+    flex-direction:row;
+ justify-content: space-evenly;
+}
+.Videocour_button{
+    border-radius: 10px;
+    border-width: 10px;
+    border-color: grey;
+    padding: 3px 6px;
+  color: white;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0px 0px 0px rgba(0,0,0,0.5),15px 15px 15px rgba(0,0,0,0.5);
+  transition: box-shadow 0.3s;
+}
+.Videocour_button:hover{
+    box-shadow: 0 0 10px rgba(0, 0, 0, 3);
+    background-color:#C0C0C0;
+}
+.Videocour_footer {
+    background-color: #333;
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+  }
+.Videocour_footer-logo {
+    margin-bottom: 20px;
+  }
+  .Videocour_footer-links {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+  }
+.Videocour_footer-links li {
+    margin: 0 15px;
+  }
+.Videocour_footer-links a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+.Videocour_footer-links a:hover {
+    color: #66ccff;
+  }

@@ -1,0 +1,161 @@
+.signup-container {
+    width: 300px;
+    margin: auto;
+    padding: 20px;
+    background: #ffffff;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    text-align: center;
+}
+.signup_body{
+    padding-bottom: 10%;
+}
+
+#signup_navbar {
+    width: 1215px;
+    display: flex;
+    flex-direction: row;
+}
+
+#signup_imgone {
+    margin-left: 2px;
+    height: 130px;
+    width: 350px;
+}
+
+.signup_body {
+    background-image: url('../../../public/assets/navimg.png');
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+}
+
+#signup_a5 {
+    color: black;
+    margin-right: 0px;
+    margin-top: 35px;
+    font-size: x-large;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    text-decoration: none;
+    border: 1.5px solid white;
+    border-radius: 5px;
+    background-color: white;
+    box-shadow: none;
+    transition: none;
+    font-family: 'Times New Roman', Times, serif;
+    position: absolute;
+    right: 8.5%;
+}
+
+.signup-h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.signup-input-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.sign-up-flex-row{
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.signup-label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.signup-input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    
+}
+
+.signup-input-phone{
+    width: 100%;
+    border-top-left-radius: 0px;
+    border-bottom-left-radius: 0px;
+}
+
+.signup-button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background-color: #28a745; 
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-bottom: 5%;
+    box-shadow: none;
+}
+
+.signup-button:hover {
+    background-color: #218838;
+}
+
+.signup-error {
+    color: red;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.signup-success {
+    color: green;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+/* Style for phone input container */
+.phone-container {
+    display: flex;
+    align-items: center;
+}
+
+/* Dropdown for country code */
+.country-code-dropdown {
+    padding-top: 2.5%;
+    padding-bottom: 2.5%;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 5px 0 0 5px;
+    background-color: #f9f9f9;
+    cursor: pointer;
+    outline: none;
+    max-width: min-content;
+    
+}
+
+/* Phone number input */
+.phone-input {
+    flex: 1;
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-left: none;
+    border-radius: 0 5px 5px 0;
+    outline: none;
+}
+
+/* Hover and focus effects */
+.country-code-dropdown:hover, .phone-input:hover {
+    border-color: #007bff;
+}
+
+.country-code-dropdown:focus, .phone-input:focus {
+    border-color: #0056b3;
+}
+
+
+.error {
+    color: red;
+    font-size: 14px;
+    margin-top: 5px;
+}
